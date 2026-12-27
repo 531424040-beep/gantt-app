@@ -1,0 +1,15 @@
+{
+  "name": "penjadwal-proyek-pengadaan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi web penjadwal proyek pengadaan sistem informasi (Gantt chart, CPM, diagram jaringan) tanpa server.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/unit.test.js",
+    "test:e2e": "node tests/e2e.test.js",
+    "test:all": "npm test && npm run test:e2e"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

@@ -1,0 +1,16 @@
+# Dependensi
+node_modules/
+
+# File rahasia
+.env
+.env.*
+*.pem
+*.key
+
+# Hasil pengujian
+tests/screenshots/
+
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Penjadwal Proyek Pengadaan Sistem Informasi</title>
+  <meta name="description" content="Aplikasi penjadwal proyek pengadaan sistem informasi: aktivitas, Gantt chart, diagram jaringan, dan jalur kritis. Data tersimpan di browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4ed8'/%3E%3Cpath d='M7 10h12M7 16h18M7 22h9' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/" aria-label="Penjadwal Proyek - Beranda">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+            <path d="M4 6h9M4 12h13M4 18h7" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Penjadwal Proyek</strong>
+          <small>Pengadaan Sistem Informasi</small>
+        </span>
+      </a>
+      <span class="topbar-note">Data tersimpan di browser Anda</span>
+    </div>
+  </header>
+
+  <main id="app" class="page"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <noscript>
+    <p style="text-align:center;padding:24px">Aplikasi ini membutuhkan JavaScript. Aktifkan JavaScript di browser Anda.</p>
+  </noscript>
+
+  <script src="js/utils.js"></script>
+  <script src="js/schedule.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/gantt.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
