@@ -22,6 +22,46 @@ Pilih salah satu:
 
 Data tersimpan di browser yang sama. Jika Anda membuka lewat `http://localhost:8080` dan lewat `file://`, keduanya memiliki penyimpanan terpisah.
 
+## Tampilan Aplikasi
+
+Tangkapan layar berikut diambil dari aplikasi ini dengan data contoh (**Muat Data Contoh**) pada proyek *Pengadaan Sistem Informasi Akademik*.
+
+### Beranda
+
+Daftar proyek berupa kartu dengan progres, status, dan ringkasan tanggal.
+
+![Beranda: dua kartu proyek contoh dengan progres dan status](docs/screenshots/beranda.png)
+
+### Ringkasan
+
+Kartu statistik proyek, rangkaian aktivitas kritis, dan info proyek.
+
+![Ringkasan: kartu statistik, jalur kritis, dan info proyek](docs/screenshots/ringkasan.png)
+
+### Aktivitas
+
+Tabel aktivitas berisi durasi, tanggal mulai dan selesai, pendahulu, penanggung jawab, dan progres.
+
+![Aktivitas: tabel 12 aktivitas dengan tanggal, pendahulu, penanggung jawab, dan progres](docs/screenshots/aktivitas.png)
+
+### Gantt Chart
+
+Batang aktivitas dan milestone, arsiran akhir pekan, garis hari ini, dan garis deadline. Geser ke samping untuk melihat seluruh jadwal.
+
+![Gantt Chart: batang aktivitas, milestone, garis hari ini, dan deadline](docs/screenshots/gantt-chart.png)
+
+### Diagram Jaringan
+
+Kotak aktivitas kritis dan panah ketergantungan antaraktivitas per lapisan. Geser ke samping bila diagram lebar.
+
+![Diagram Jaringan: kotak aktivitas kritis dan panah ketergantungan](docs/screenshots/diagram-jaringan.png)
+
+### Jalur Kritis
+
+Ringkasan durasi proyek dan tabel ES, EF, LS, LF, slack, serta status Kritis/Longgar.
+
+![Jalur Kritis: ringkasan durasi dan tabel ES, EF, LS, LF, slack, status](docs/screenshots/jalur-kritis.png)
+
 ## Fitur
 
 ### 1. Beranda
@@ -85,6 +125,7 @@ server.js             Server statis lokal opsional (npm start)
 tests/unit.test.js    Uji unit logika
 tests/e2e.test.js     Uji E2E di Chrome/Edge headless
 tests/screenshots/    Tangkapan layar hasil uji E2E
+docs/screenshots/     Tangkapan layar untuk README (data contoh)
 ```
 
 Kunci penyimpanan: `penjadwal-proyek-pengadaan-v1` (JSON `{ version, projects }`).
